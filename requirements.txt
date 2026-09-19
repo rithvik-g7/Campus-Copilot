@@ -1,0 +1,16 @@
+# ---- Needed now (indexing) ----
+pymupdf4llm          # PDF -> markdown (installs PyMuPDF automatically)
+chromadb             # vector database
+sentence-transformers  # embedding model (bge-m3); installs torch automatically
+
+# ---- Needed for the query pipeline (next stage) ----
+rank-bm25            # keyword search for hybrid retrieval
+python-dotenv        # load API keys from a .env file
+anthropic            # LLM API (swap for openai / google-generativeai if you use another provider)
+FlagEmbedding        # bge-reranker for reranking
+
+# ---- Needed for the backend and UI ----
+fastapi              # backend API
+uvicorn              # server to run FastAPI
+streamlit            # quick prototype UI (or use gradio)
+openai
